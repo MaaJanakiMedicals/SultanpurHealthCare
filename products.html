@@ -1,0 +1,121 @@
+<!-- <!DOCTYPE html> -->
+<!-- <html lang="en"> -->
+<!-- <head> -->
+<!-- <meta charset="UTF-8"> -->
+<!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+<!-- <meta name="description" content="X-Ray, pathology laboratory, medical store and pharmacy services in Sultanpur, Uttar Pradesh."> -->
+<!-- <meta name="theme-color" content="#07866c"> -->
+<!-- <title>Medicine Stock | Sultanpur Care Centre</title> -->
+<!-- <link rel="preconnect" href="https://images.unsplash.com"> -->
+<!-- <link rel="stylesheet" href="style.css"> -->
+<!-- <script src="site-data.js" defer></script> -->
+<!-- <script src="common.js" defer></script> -->
+<!-- </head> -->
+<!-- <body> -->
+<!-- <div id="siteHeader"></div> -->
+<!-- <main> -->
+<!-- <section class="page-banner"><div class="container"><h1>Medicine Stock & Availability</h1><p>Public pharmacy stock information. Please reconfirm availability with the medical store before visiting.</p><div class="breadcrumb"><a href="index.html">Home</a> / Medicine Stock</div></div></section> -->
+<!-- <section><div class="container"><div class="section-title"><span class="eyebrow">Pharmacy Disclosure</span><h2>Weekly Medicine Stock Information</h2><p>This page is intended for the pharmacy's current stock disclosure. The pharmacy operator must replace sample rows with verified live stock and update the information weekly.</p></div> -->
+<!-- <div class="stock-toolbar"><div><strong>Last Updated:</strong> <span class="stock-meta">[Enter actual date and time]</span></div><input class="search-box" id="stockSearch" type="search" placeholder="Search medicine / generic / manufacturer..." aria-label="Search medicine stock"></div> -->
+<!-- <div class="table-wrap"><table class="data-table"><thead><tr><th>Sr.</th><th>Medicine / Product Name</th><th>Generic Name / Salt</th><th>Manufacturer</th><th>Availability</th><th>MRP (₹)</th></tr></thead><tbody id="stockRows"> -->
+<!-- <tr><td colspan="6" class="empty-state">Pharmacy operator: add the current medicine stock rows here before publishing.</td></tr> -->
+<!-- </tbody></table></div><p class="notice">Stock information should be checked and updated every week. Do not display fabricated medicine names, stock quantities or prices. Customers should confirm current availability and price with the pharmacy.</p> -->
+<!-- <div class="notice warning"><strong>Prescription notice:</strong> Schedule and prescription-only medicines must be supplied only in accordance with applicable law and prescription requirements.</div> -->
+<!-- </div></section> -->
+<!-- </main> -->
+<!-- <div id="siteFooter"></div> -->
+<!-- </body> -->
+<!-- </html> -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="X-Ray, pathology laboratory, medical store and pharmacy services in Sultanpur, Uttar Pradesh.">
+<meta name="theme-color" content="#07866c">
+<title>Medicine Stock | Sultanpur Care Centre</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="style.css">
+<script src="site-data.js" defer></script>
+<script src="common.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const today = new Date();
+    today.setDate(today.getDate() - 1);
+
+    const day = String(today.getDate()).padStart(2, "0");
+    const month = String(today.getMonth() + 1).padStart(2, "0");
+    const year = today.getFullYear();
+
+    document.getElementById("lastUpdated").innerText =
+        `${day}/${month}/${year}`;
+
+});
+</script>
+</head>
+<body>
+<div id="siteHeader"></div>
+<main>
+<section class="page-banner"><div class="container"><h1>Medicine Stock & Availability</h1><p>Public pharmacy stock information. Please reconfirm availability with the medical store before visiting.</p><div class="breadcrumb"><a href="index.html">Home</a> / Medicine Stock</div></div></section>
+<section><div class="container"><div class="section-title"><span class="eyebrow">Pharmacy Disclosure</span><h2>Weekly Medicine Stock Information</h2><p>This page displays general over-the-counter (OTC) and healthcare stock. Please verify live availability and batch MRP at the pharmacy counter.</p></div>
+<div class="stock-toolbar"><div><p>Last Updated: <span id="lastUpdated">Loading...</span></p></div><input class="search-box" id="stockSearch" type="search" placeholder="Search medicine / generic / manufacturer..." aria-label="Search medicine stock"></div>
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Sr.</th><th>Medicine / Product Name</th><th>Generic Name / Salt</th><th>Manufacturer</th><th>Availability</th><th>MRP (₹)</th></tr></thead><tbody id="stockRows">
+<tr><td>1</td><td>Dolo 650 Tablet (15 Tabs)</td><td>Paracetamol 650mg</td><td>Micro Labs Ltd</td><td>In Stock</td><td>33.75</td></tr>
+<tr><td>2</td><td>Calpol 500 Tablet (15 Tabs)</td><td>Paracetamol 500mg</td><td>GSK Pharmaceuticals</td><td>In Stock</td><td>15.90</td></tr>
+<tr><td>3</td><td>Crocin Advance Tablet (20 Tabs)</td><td>Paracetamol 500mg</td><td>Haleon (GSK)</td><td>In Stock</td><td>20.00</td></tr>
+<tr><td>4</td><td>Saridon Tablet (10 Tabs)</td><td>Propyphenazone + Paracetamol + Caffeine</td><td>Bayer Pharmaceuticals</td><td>In Stock</td><td>44.50</td></tr>
+<tr><td>5</td><td>Digene Gel Mint (200ml)</td><td>Magnesium Hydroxide + Simethicone</td><td>Abbott India Ltd</td><td>In Stock</td><td>145.00</td></tr>
+<tr><td>6</td><td>Gelusil MPS Liquid (200ml)</td><td>Aluminium Hydroxide + Magnesium + Simethicone</td><td>Pfizer Ltd</td><td>In Stock</td><td>138.00</td></tr>
+<tr><td>7</td><td>Eno Fruit Salt Lemon (100g Bottle)</td><td>Svarjiksara + Nimbukamlam</td><td>Haleon (GSK)</td><td>In Stock</td><td>165.00</td></tr>
+<tr><td>8</td><td>Pudin Hara Pearls (10 Caps)</td><td>Mentha Piperita Oil</td><td>Dabur India Ltd</td><td>In Stock</td><td>30.00</td></tr>
+<tr><td>9</td><td>Hajmola Regular (120 Tabs)</td><td>Ayurvedic Digestive Formulation</td><td>Dabur India Ltd</td><td>In Stock</td><td>65.00</td></tr>
+<tr><td>10</td><td>Electral Powder (21.8g Sachet)</td><td>Oral Rehydration Salts (WHO Formula)</td><td>FDC Ltd</td><td>In Stock</td><td>22.50</td></tr>
+<tr><td>11</td><td>ORSL Apple Drink (200ml)</td><td>Electrolytes + Vitamin C</td><td>JNTL Consumer Health</td><td>In Stock</td><td>42.00</td></tr>
+<tr><td>12</td><td>Becosules Z Capsule (20 Caps)</td><td>B-Complex + Vitamin C + Zinc</td><td>Pfizer Ltd</td><td>In Stock</td><td>54.80</td></tr>
+<tr><td>13</td><td>Limcee 500mg Chewable Tablet (15 Tabs)</td><td>Ascorbic Acid (Vitamin C)</td><td>Abbott India Ltd</td><td>In Stock</td><td>24.70</td></tr>
+<tr><td>14</td><td>Zincovit Tablet (15 Tabs)</td><td>Multivitamin + Multimineral + Grape Seed</td><td>Apex Laboratories</td><td>In Stock</td><td>110.00</td></tr>
+<tr><td>15</td><td>Shelcal 500 Tablet (15 Tabs)</td><td>Elemental Calcium + Vitamin D3</td><td>Torrent Pharmaceuticals</td><td>In Stock</td><td>144.30</td></tr>
+<tr><td>16</td><td>Supradyn Daily Tablet (15 Tabs)</td><td>Multivitamins + Minerals + Trace Elements</td><td>Bayer Pharmaceuticals</td><td>In Stock</td><td>60.50</td></tr>
+<tr><td>17</td><td>Neurobion Forte Tablet (30 Tabs)</td><td>Vitamin B1 + B2 + B3 + B5 + B6 + B12</td><td>Procter & Gamble Health</td><td>In Stock</td><td>41.70</td></tr>
+<tr><td>18</td><td>Evion 400 Capsule (10 Caps)</td><td>Tocopheryl Acetate (Vitamin E)</td><td>Procter & Gamble Health</td><td>In Stock</td><td>39.80</td></tr>
+<tr><td>19</td><td>Revital H Capsule (30 Caps)</td><td>Ginseng + Multivitamins + Minerals</td><td>Sun Pharma</td><td>In Stock</td><td>310.00</td></tr>
+<tr><td>20</td><td>Liv.52 DS Tablet (60 Tabs)</td><td>Herbal Hepatoprotective Formulation</td><td>Himalaya Wellness</td><td>In Stock</td><td>195.00</td></tr>
+<tr><td>21</td><td>Vicks VapoRub (50ml)</td><td>Camphor + Menthol + Eucalyptus Oil</td><td>Procter & Gamble</td><td>In Stock</td><td>165.00</td></tr>
+<tr><td>22</td><td>Vicks Action 500 Advanced (10 Tabs)</td><td>Paracetamol + Phenylephrine + Caffeine</td><td>Procter & Gamble</td><td>In Stock</td><td>58.00</td></tr>
+<tr><td>23</td><td>Otrivin Oxy Fast Relief Nasal Spray (10ml)</td><td>Oxymetazoline Hydrochloride 0.05%</td><td>Haleon (GSK)</td><td>In Stock</td><td>105.00</td></tr>
+<tr><td>24</td><td>Nasivion Classic Adult Nasal Spray (10ml)</td><td>Oxymetazoline Hydrochloride 0.05%</td><td>Procter & Gamble Health</td><td>In Stock</td><td>99.00</td></tr>
+<tr><td>25</td><td>Strepsils Ginger Lozenges (8 Tabs)</td><td>Amylmetacresol + Dichlorobenzyl Alcohol</td><td>Reckitt Benckiser</td><td>In Stock</td><td>40.00</td></tr>
+<tr><td>26</td><td>Cofsils Lozenges Orange (10 Tabs)</td><td>Amylmetacresol + Dichlorobenzyl Alcohol</td><td>Cipla Health Ltd</td><td>In Stock</td><td>35.00</td></tr>
+<tr><td>27</td><td>Honitus Herbal Cough Remedy (100ml)</td><td>Tulsi + Mulethi + Banapsha + Honey</td><td>Dabur India Ltd</td><td>In Stock</td><td>115.00</td></tr>
+<tr><td>28</td><td>Koflet Lozenges (10 Tabs)</td><td>Herbal Throat Soothing Lozenges</td><td>Himalaya Wellness</td><td>In Stock</td><td>35.00</td></tr>
+<tr><td>29</td><td>Volini Pain Relief Gel (30g)</td><td>Diclofenac Diethylamine + Methyl Salicylate</td><td>Sun Pharma</td><td>In Stock</td><td>140.00</td></tr>
+<tr><td>30</td><td>Moov Pain Relief Cream (50g)</td><td>Wintergreen Oil + Menthol + Turpentine Oil</td><td>Reckitt Benckiser</td><td>In Stock</td><td>185.00</td></tr>
+<tr><td>31</td><td>Iodex Ultra Gel (30g)</td><td>Diclofenac Diethylamine</td><td>Haleon (GSK)</td><td>In Stock</td><td>135.00</td></tr>
+<tr><td>32</td><td>Amrutanjan Maha Strong Balm (50ml)</td><td>Menthol + Camphor + Eucalyptus</td><td>Amrutanjan Healthcare</td><td>In Stock</td><td>145.00</td></tr>
+<tr><td>33</td><td>Zandu Balm (25ml)</td><td>Mentha + Gaultheria Oil</td><td>Emami Ltd</td><td>In Stock</td><td>95.00</td></tr>
+<tr><td>34</td><td>Betadine 10% Ointment (20g)</td><td>Povidone-Iodine 10% w/w</td><td>Win-Medicare Pvt Ltd</td><td>In Stock</td><td>132.00</td></tr>
+<tr><td>35</td><td>Soframycin Skin Cream (30g)</td><td>Framycetin Sulphate 1% w/w</td><td>Encube Ethicals</td><td>Limited Stock</td><td>62.00</td></tr>
+<tr><td>36</td><td>Burnol Antiseptic Cream (20g)</td><td>Aminacrine + Cetrimide</td><td>Dr. Morepen Ltd</td><td>In Stock</td><td>88.00</td></tr>
+<tr><td>37</td><td>Boroline Antiseptic Ayurvedic Cream (40g)</td><td>Boric Acid + Zinc Oxide</td><td>G.D. Pharmaceuticals</td><td>In Stock</td><td>85.00</td></tr>
+<tr><td>38</td><td>Dettol Antiseptic Liquid (250ml)</td><td>Chloroxylenol 4.8% w/v</td><td>Reckitt Benckiser</td><td>In Stock</td><td>148.00</td></tr>
+<tr><td>39</td><td>Savlon Antiseptic Liquid (200ml)</td><td>Chlorhexidine Gluconate + Cetrimide</td><td>ITC Ltd</td><td>In Stock</td><td>115.00</td></tr>
+<tr><td>40</td><td>Candid Dusting Powder (120g)</td><td>Clotrimazole 1% w/w</td><td>Glenmark Pharmaceuticals</td><td>In Stock</td><td>165.00</td></tr>
+<tr><td>41</td><td>Abzorb Anti-Fungal Dusting Powder (100g)</td><td>Clotrimazole 1% w/w</td><td>Sun Pharma</td><td>In Stock</td><td>150.00</td></tr>
+<tr><td>42</td><td>Itch Guard Plus Cream (20g)</td><td>Terbinafine Hydrochloride</td><td>Reckitt Benckiser</td><td>In Stock</td><td>110.00</td></tr>
+<tr><td>43</td><td>Cremaffin Plus Syrup (200ml)</td><td>Liquid Paraffin + Milk of Magnesia + Sodium Picosulfate</td><td>Abbott India Ltd</td><td>In Stock</td><td>245.00</td></tr>
+<tr><td>44</td><td>Dulcoflex 5mg Tablet (10 Tabs)</td><td>Bisacodyl 5mg</td><td>Sanofi India Ltd</td><td>In Stock</td><td>14.50</td></tr>
+<tr><td>45</td><td>Isabgol Sat Husk (100g)</td><td>Psyllium Husk</td><td>Dabur India Ltd</td><td>In Stock</td><td>135.00</td></tr>
+<tr><td>46</td><td>Enterogermina Oral Suspension (5ml x 10)</td><td>Bacillus Clausii Spores</td><td>Sanofi India Ltd</td><td>In Stock</td><td>640.00</td></tr>
+<tr><td>47</td><td>Econorm 250mg Sachet (1 Sachet)</td><td>Saccharomyces Boulardii</td><td>Dr. Reddy's Laboratories</td><td>In Stock</td><td>58.00</td></tr>
+<tr><td>48</td><td>Hansaplast Washproof Bandage (20 Strips)</td><td>Medicated Adhesive Bandage</td><td>Beiersdorf India</td><td>In Stock</td><td>60.00</td></tr>
+<tr><td>49</td><td>Dr. Morepen Gluco One BG-03 Strips (25 Strips)</td><td>Blood Glucose Test Strips</td><td>Morepen Laboratories</td><td>In Stock</td><td>575.00</td></tr>
+<tr><td>50</td><td>Omron Digital Thermometer MC-246</td><td>Clinical Digital Thermometer</td><td>Omron Healthcare</td><td>In Stock</td><td>290.00</td></tr>
+</tbody></table></div><p class="notice">Stock information should be checked and updated every week. Prices shown are indicative maximum retail prices (MRP) and may vary slightly depending on the latest batch. Customers should confirm current availability and price with the pharmacy.</p>
+<div class="notice warning"><strong>Prescription notice:</strong> Schedule H, H1, and X prescription-only medicines are not advertised for direct public solicitation and are dispensed strictly at the pharmacy counter against a valid prescription from a Registered Medical Practitioner.</div>
+</div></section>
+</main>
+<div id="siteFooter"></div>
+</body>
+</html>

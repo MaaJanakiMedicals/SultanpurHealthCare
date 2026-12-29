@@ -1,0 +1,1 @@
+/* Shared interactions are implemented in common.js. */

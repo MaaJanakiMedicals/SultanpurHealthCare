@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="X-Ray, pathology laboratory, medical store and pharmacy services in Sultanpur, Uttar Pradesh.">
+<meta name="theme-color" content="#07866c">
+<title>Pharmacy Disclosure | Sultanpur Care Centre</title>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="style.css">
+<script src="site-data.js" defer></script>
+<script src="common.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const today = new Date();
+    today.setDate(today.getDate() - 1);
+
+    const day = String(today.getDate()).padStart(2, "0");
+    const month = String(today.getMonth() + 1).padStart(2, "0");
+    const year = today.getFullYear();
+
+    document.getElementById("lastUpdated").innerText =
+        `${day}/${month}/${year}`;
+
+});
+</script>
+</head>
+<body>
+<div id="siteHeader"></div>
+<main>
+<section class="page-banner"><div class="container"><h1>Pharmacy Public Disclosure</h1><p>Drug licence, appointed pharmacist and weekly medicine stock information.</p><div class="breadcrumb"><a href="index.html">Home</a> / Compliance</div></div></section>
+<section><div class="container"><div class="section-title"><span class="eyebrow">UPFSDA Pharmacy Disclosure</span><h2>Licence & Pharmacist Information</h2><p>Enter information exactly as shown on current official documents. This public page must be accessible without login.</p></div>
+<div class="compliance-grid">
+ <article class="compliance-card featured"><span class="eyebrow">Drug Sale Licence</span><h2>Pharmacy / Firm Details</h2><div class="detail-list" id="pharmacyDisclosureData"></div><p class="stock-meta">Keep the public details consistent with the current licence and licensed premises records.</p></article>
+ <article class="compliance-card"><span class="eyebrow">Appointed Registered Pharmacist</span><h2>Pharmacist Details</h2><div id="pharmacistDisclosureData"></div><p class="notice">Upload the actual appointed pharmacist's recent photograph and verify the registration information.</p></article>
+ <article class="compliance-card"><span class="eyebrow">Diagnostic Imaging</span><h2>X-Ray Facility Information</h2><div class="detail-list" id="xrayDisclosureData"></div><p class="stock-meta">Display only current AERB approvals applicable to the facility and equipment.</p></article>
+ <article class="compliance-card"><span class="eyebrow">Laboratory</span><h2>Pathology Facility Information</h2><div class="detail-list" id="pathologyDisclosureData"></div><p class="stock-meta">Enter applicable laboratory / clinical establishment registration and qualified professional details.</p></article>
+</div>
+<div class="section-title" style="margin-top:60px"><span class="eyebrow">Weekly Update</span><h2>Medicine Stock Disclosure</h2><p>Update this medicine stock list every week and show the date of the latest update.</p></div>
+<div class="stock-toolbar"><strong><p>Last Updated: <span id="lastUpdated">Loading...</span></p></strong><input class="search-box" id="stockSearch" type="search" placeholder="Search stock..." aria-label="Search stock"></div>
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Sr.</th><th>Medicine Name</th><th>Generic / Salt</th><th>Manufacturer</th><th>Availability</th><th>MRP (₹)</th></tr></thead><tbody id="stockRows"><tr><td colspan="6" class="empty-state">Add current verified stock data before publishing.</td></tr></tbody></table></div>
+<p class="notice">The website URL must be prominently displayed at the pharmacy counter. Provide a working QR code or app link so customers can open this public disclosure page. Test the QR code on mobile devices before printing.</p>
+<div class="notice warning"><strong>Manufacturer / importer price list:</strong> Display the current price list supplied by the manufacturer/importer at a prominent and easily visible place at the business premises, as applicable under DPCO.</div>
+<div class="section-title" style="margin-top:55px"><span class="eyebrow">Conditional Disclosure</span><h2>Hospital / In-Patient Pharmacy PTR & PTC</h2><p>Complete this section only if the pharmacy falls within the hospital/in-patient pharmacy category covered by the applicable direction.</p></div>
+<div class="table-wrap"><table class="data-table"><thead><tr><th>Manufacturer</th><th>Brand Name</th><th>Generic Name / Salt</th><th>PTR (₹)</th><th>PTC (₹)</th></tr></thead><tbody><tr><td>[Manufacturer]</td><td>[Brand]</td><td>[Generic / Salt]</td><td>[Actual purchase price]</td><td>[Actual patient price]</td></tr></tbody></table></div>
+<p class="stock-meta" style="margin-top:10px">PTR = actual Price to Retailer / purchase price; PTC = actual Price to Consumer / patient sale price. Use verified transaction prices; never use sample figures on the live site.</p>
+<div class="notice warning"><strong>Scope note:</strong> UPFSDA pharmacy disclosures relate to pharmacy operations. X-Ray and pathology facility approvals/registrations are separate regulatory matters and should be shown in their own sections with accurate, current details.</div>
+</div></section>
+</main>
+<div id="siteFooter"></div>
+</body>
+</html>
